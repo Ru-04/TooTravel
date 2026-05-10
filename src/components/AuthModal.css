@@ -1,0 +1,271 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.auth-modal {
+  width: 950px;
+  height: 560px;
+  background: rgb(248, 246, 246);
+  border-radius: 24px;
+  overflow: hidden;
+  display: flex;
+  position: relative;
+  animation: popup 0.25s ease;
+}
+
+@keyframes popup {
+  from {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.close-btn {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  color: #111827;
+  z-index: 10;
+}
+
+.modal-left {
+  width: 55%;
+  height: 100%;
+}
+
+.modal-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modal-right {
+  width: 45%;
+  padding: 50px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #111827;
+}
+
+.account-tabs {
+  display: flex;
+  margin-bottom: 35px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #c9cfdb;
+}
+
+.account-tabs button {
+  flex: 1;
+  border: none;
+  padding: 16px;
+  cursor: pointer;
+  font-weight: 700;
+  background: transparent;
+}
+
+.active-tab {
+  background: #008cff !important;
+  color: rgb(251, 247, 247);
+}
+
+.modal-right h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.modal-subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.phone-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.phone-input span {
+  padding: 16px;
+  background: #f8fafc;
+  font-weight: 600;
+}
+
+.phone-input input {
+  flex: 1;
+  background: #c9cfdb;
+  border: none;
+  padding: 16px;
+  font-size: 16px;
+  color: #111827;
+  outline: none;
+}
+.otp-input {
+  width: 100%;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  background: #c9cfdb;
+  font-size: 16px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.modal-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  background: #008cff;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.modal-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.modal-error {
+  margin-top: 16px;
+  color: red;
+  font-size: 14px;
+}
+
+.otp-box {
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  color: #1e40af;
+  font-size: 16px;
+}
+.auth-title {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #8c9cc1;
+}
+
+.auth-subtitle {
+  color: #6b7280;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
+.resend-btn {
+  margin-top: 12px;
+  border: none;
+  background: transparent;
+  color: #008cff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.otp-box strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 24px;
+  letter-spacing: 4px;
+}
+.back-btn {
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  cursor: pointer;
+  color: #010715;
+}
+.demo-vendor-box {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 14px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.demo-vendor-box strong {
+  color: #1e40af;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.demo-vendor-box p {
+  color: #1f2937;
+  font-size: 14px;
+}
+.close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: #f3f4f6;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  z-index: 50;
+}
+
+.close-btn:hover {
+  background: #e5e7eb;
+}
+
+.demo-vendor-box {
+  margin-top: 12px;
+  margin-bottom: 18px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #fff7ed;
+  border: 1px solid #fdba74;
+  text-align: center;
+}
+
+.demo-vendor-box p {
+  margin: 0;
+  font-size: 14px;
+  color: #9a3412;
+}
+
+.demo-vendor-box strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 20px;
+  color: #ea580c;
+}
+.auth-modal {
+  width: 900px;
+  max-width: 95%;
+  height: 90vh;
+  background: white;
+  border-radius: 24px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  position: relative;
+}
