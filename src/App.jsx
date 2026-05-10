@@ -4,7 +4,7 @@ import './App.css'
 
 import { Dashboard } from './components/Dashboard.jsx'
 import { AuthModal } from './components/AuthModal.jsx'
-import { HomePage } from './components/homePage.jsx'
+import { HomePage } from './components/homepage.jsx'
 import { ServiceModal } from './components/ServiceModal.jsx'
 
 import {
