@@ -185,13 +185,6 @@ function App() {
 
         <div className="logo">CC96 Travel</div>
 
-        <div className="nav-links">
-          <button>Flights</button>
-          <button>Hotels</button>
-          <button>Holidays</button>
-          <button>Cabs</button>
-        </div>
-
         <div className="nav-right">
 
           {!currentUser ? (
